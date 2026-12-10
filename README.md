@@ -76,3 +76,9 @@ otherwise. Each app has its own license in its own repository.
 | Formula | Description |
 | --- | --- |
 | [`lmq`](https://github.com/GAM3RG33K/LM-QWENT) | Local Qwen4-35B-A3B inference engine for 16 GB Apple silicon (`brew install GAM3RG33K/tap/lmq`) |
+
+## Available formulae
+
+| Formula | Description |
+| --- | --- |
+| [`lmq`](https://github.com/GAM3RG33K/LM-QWENT) | Local Qwen4-35B-A3B inference engine for 16 GB Apple silicon (`brew install GAM3RG33K/tap/lmq`) |
