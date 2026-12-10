@@ -58,3 +58,9 @@ itself (a cask that won't install, a wrong checksum) can be opened here.
 
 Cask files are published under the [MIT License](LICENSE) unless a file says
 otherwise. Each app has its own license in its own repository.
+
+## Available formulae
+
+| Formula | Description |
+| --- | --- |
+| [`lmq`](https://github.com/GAM3RG33K/LM-QWENT) | Local Qwen4-35B-A3B inference engine for 16 GB Apple silicon (`brew install GAM3RG33K/tap/lmq`) |
