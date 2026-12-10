@@ -4,8 +4,8 @@
 class Lmq < Formula
   desc "Local Qwen4-35B-A3B inference engine for 16 GB Apple silicon, with an OpenAI-compatible server"
   homepage "https://github.com/GAM3RG33K/LM-QWENT"
-  url "https://github.com/GAM3RG33K/LM-QWENT/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "b63f8c4213011ad42a31b0bc5c844bbad68bd1229160c1b2357e21c53835dbfc"
+  url "https://github.com/GAM3RG33K/LM-QWENT/archive/refs/tags/v0.2.2.tar.gz"
+  sha256 "339cd38442dc2e7b6875b490ce06f502b8620b8f316998a1a66c1175ac57a790"
   license "MIT"
   head "https://github.com/GAM3RG33K/LM-QWENT.git", branch: "main"
 
